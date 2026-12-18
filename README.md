@@ -101,3 +101,18 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bitopiit-dev&label=Profile%20views&color=9D00FF&style=flat-square" alt="Profile views" />
 </p>
+
+
+## Featured Projects
+
+- **Production Dashboard** — live, used by 3,800+ garments-factory workers
+- **RMG Machine Maintenance Survey** — mobile + web survey with central reporting
+- **Cricket Score Board** — installed and used by 2,000+ people
+- **IE Line Balancer** — ready for operation
+- **IT Help Desk** — office IT ticketing system
+
+## Connect
+
+- Portfolio: https://bitopiit-dev.github.io/
+- LinkedIn: https://www.linkedin.com/in/arifurrahman-it
+- Instagram: https://www.instagram.com/a.rahman9584
